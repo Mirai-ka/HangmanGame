@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.GallowsPlay" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Основные цвета -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorSecondary">@color/teal_200</item>
+
+        <!-- Фон -->
+        <item name="android:windowBackground">@color/bg_main</item>
+
+        <!-- Цвета текста -->
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+</resources>
